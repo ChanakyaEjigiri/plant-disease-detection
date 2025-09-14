@@ -1,0 +1,728 @@
+[
+  {
+    "label": "Apple__Black_rot",
+    "crop": "Apple",
+    "disease": "Black rot",
+    "status": "Diseased",
+    "cause": "Fungus Botryosphaeria obtusa",
+    "cure": "Prune infected branches and apply fungicides.",
+    "sample_images": [
+      "images/Apple__Black_rot_1.jpg"
+    ]
+  },
+  {
+    "label": "Apple__Cedar_apple_rust",
+    "crop": "Apple",
+    "disease": "Cedar apple rust",
+    "status": "Diseased",
+    "cause": "Fungus Gymnosporangium juniperi-virginianae",
+    "cure": "Use resistant varieties and fungicidal sprays.",
+    "sample_images": [
+      "images/CedarAppleRust(5).JPG","images/CedarAppleRust(5).JPG","images/CedarAppleRust(5).JPG"
+    ]
+  },
+  {
+    "label": "Apple__Healthy",
+    "crop": "Apple",
+    "disease": "Healthy",
+    "status": "Healthy",
+    "cause": "None",
+    "cure": "No treatment necessary.",
+    "sample_images": [
+      "images/Apple__Healthy_1.jpg"
+    ]
+  },
+  {
+    "label": "Apple__Scab",
+    "crop": "Apple",
+    "disease": "Scab",
+    "status": "Diseased",
+    "cause": "Fungus Venturia inaequalis",
+    "cure": "Apply fungicides early in the season.",
+    "sample_images": [
+      "images/Apple__Scab_1.jpg"
+    ]
+  },
+  {
+    "label": "Bell_pepper__Bacterial_spot",
+    "crop": "Bell_pepper",
+    "disease": "Bacterial spot",
+    "status": "Diseased",
+    "cause": "Bacterium Xanthomonas campestris",
+    "cure": "Use disease-free seeds and copper-based sprays.",
+    "sample_images": [
+      "images/Bell_pepper__Bacterial_spot_1.jpg"
+    ]
+  },
+  {
+    "label": "Bell_pepper__Healthy",
+    "crop": "Bell_pepper",
+    "disease": "Healthy",
+    "status": "Healthy",
+    "cause": "None",
+    "cure": "No treatment necessary.",
+    "sample_images": [
+      "images/Bell_pepper__Healthy_1.jpg"
+    ]
+  },
+  {
+    "label": "Cherry__Healthy",
+    "crop": "Cherry",
+    "disease": "Healthy",
+    "status": "Healthy",
+    "cause": "None",
+    "cure": "No treatment necessary.",
+    "sample_images": [
+      "images/Cherry__Healthy_1.jpg"
+    ]
+  },
+  {
+    "label": "Cherry__Powdery_mildew",
+    "crop": "Cherry",
+    "disease": "Powdery mildew",
+    "status": "Diseased",
+    "cause": "Fungal pathogens (Podosphaera spp.)",
+    "cure": "Apply sulfur-based fungicides and improve air circulation.",
+    "sample_images": [
+      "images/Cherry__Powdery_mildew_1.jpg"
+    ]
+  },
+  {
+    "label": "Citrus__Black_spot",
+    "crop": "Citrus",
+    "disease": "Black spot",
+    "status": "Diseased",
+    "cause": "Fungus Guignardia citricarpa",
+    "cure": "Apply fungicides and remove infected fruit.",
+    "sample_images": [
+      "images/Citrus__Black_spot_1.jpg"
+    ]
+  },
+  {
+    "label": "Citrus__Canker",
+    "crop": "Citrus",
+    "disease": "Canker",
+    "status": "Diseased",
+    "cause": "Bacterium Xanthomonas citri",
+    "cure": "Use copper-based sprays and resistant varieties.",
+    "sample_images": [
+      "images/Citrus__Canker_1.jpg"
+    ]
+  },
+  {
+    "label": "Citrus__Greening",
+    "crop": "Citrus",
+    "disease": "Greening",
+    "status": "Diseased",
+    "cause": "Bacterium Candidatus Liberibacter",
+    "cure": "Control psyllid vectors and remove infected trees.",
+    "sample_images": [
+      "images/Citrus__Greening_1.jpg"
+    ]
+  },
+  {
+    "label": "Citrus__Healthy",
+    "crop": "Citrus",
+    "disease": "Healthy",
+    "status": "Healthy",
+    "cause": "None",
+    "cure": "No treatment necessary.",
+    "sample_images": [
+      "images/Citrus__Healthy_1.jpg"
+    ]
+  },
+  {
+    "label": "Corn__Common_rust",
+    "crop": "Corn",
+    "disease": "Common rust",
+    "status": "Diseased",
+    "cause": "Fungus Puccinia sorghi",
+    "cure": "Use resistant hybrids and apply fungicides.",
+    "sample_images": [
+      "images/Corn__Common_rust_1.jpg"
+    ]
+  },
+  {
+    "label": "Corn__Gray_leaf_spot",
+    "crop": "Corn",
+    "disease": "Gray leaf spot",
+    "status": "Diseased",
+    "cause": "Fungus Cercospora zeae-maydis",
+    "cure": "Crop rotation and resistant hybrids.",
+    "sample_images": [
+      "images/Corn__Gray_leaf_spot_1.jpg"
+    ]
+  },
+  {
+    "label": "Corn__Healthy",
+    "crop": "Corn",
+    "disease": "Healthy",
+    "status": "Healthy",
+    "cause": "None",
+    "cure": "No treatment necessary.",
+    "sample_images": [
+      "images/Corn__Healthy_1.jpg"
+    ]
+  },
+  {
+    "label": "Corn__Northern_Leaf_Blight",
+    "crop": "Corn",
+    "disease": "Northern Leaf Blight",
+    "status": "Diseased",
+    "cause": "Fungus Exserohilum turcicum",
+    "cure": "Use resistant hybrids and timely fungicide application.",
+    "sample_images": [
+      "images/Corn__Northern_Leaf_Blight_1.jpg"
+    ]
+  },
+  {
+    "label": "Grape__Black_Measles",
+    "crop": "Grape",
+    "disease": "Black Measles",
+    "status": "Diseased",
+    "cause": "Fungal pathogens (Phaeomoniella spp.)",
+    "cure": "Prune infected vines and use protective fungicides.",
+    "sample_images": [
+      "images/Grape__Black_Measles_1.jpg"
+    ]
+  },
+  {
+    "label": "Grape__Black_rot",
+    "crop": "Grape",
+    "disease": "Black rot",
+    "status": "Diseased",
+    "cause": "Fungus Guignardia bidwellii",
+    "cure": "Apply fungicides and remove mummified berries.",
+    "sample_images": [
+      "images/Grape__Black_rot_1.jpg"
+    ]
+  },
+  {
+    "label": "Grape__Healthy",
+    "crop": "Grape",
+    "disease": "Healthy",
+    "status": "Healthy",
+    "cause": "None",
+    "cure": "No treatment necessary.",
+    "sample_images": [
+      "images/Grape__Healthy_1.jpg"
+    ]
+  },
+  {
+    "label": "Grape__Isariopsis_Leaf_Spot",
+    "crop": "Grape",
+    "disease": "Isariopsis Leaf Spot",
+    "status": "Diseased",
+    "cause": "Fungus Isariopsis clavispora",
+    "cure": "Apply protective fungicides.",
+    "sample_images": [
+      "images/Grape__Isariopsis_Leaf_Spot_1.jpg"
+    ]
+  },
+  {
+    "label": "Peach__Bacterial_spot",
+    "crop": "Peach",
+    "disease": "Bacterial spot",
+    "status": "Diseased",
+    "cause": "Bacterium Xanthomonas arboricola",
+    "cure": "Use resistant varieties and copper sprays.",
+    "sample_images": [
+      "images/Peach__Bacterial_spot_1.jpg"
+    ]
+  },
+  {
+    "label": "Peach__Healthy",
+    "crop": "Peach",
+    "disease": "Healthy",
+    "status": "Healthy",
+    "cause": "None",
+    "cure": "No treatment necessary.",
+    "sample_images": [
+      "images/Peach__Healthy_1.jpg"
+    ]
+  },
+  {
+    "label": "Potato__Early_blight",
+    "crop": "Potato",
+    "disease": "Early blight",
+    "status": "Diseased",
+    "cause": "Fungus Alternaria solani",
+    "cure": "Use certified seed and apply fungicides.",
+    "sample_images": [
+      "images/Potato__Early_blight_1.jpg"
+    ]
+  },
+  {
+    "label": "Potato__Healthy",
+    "crop": "Potato",
+    "disease": "Healthy",
+    "status": "Healthy",
+    "cause": "None",
+    "cure": "No treatment necessary.",
+    "sample_images": [
+      "images/Potato__Healthy_1.jpg"
+    ]
+  },
+  {
+    "label": "Potato__Late_blight",
+    "crop": "Potato",
+    "disease": "Late blight",
+    "status": "Diseased",
+    "cause": "Oomycete Phytophthora infestans",
+    "cure": "Apply systemic fungicides and destroy infected plants.",
+    "sample_images": [
+      "images/Potato__Late_blight_1.jpg"
+    ]
+  },
+  {
+    "label": "Potato__Leafroll_virus",
+    "crop": "Potato",
+    "disease": "Leafroll virus",
+    "status": "Diseased",
+    "cause": "Potato leafroll virus (PLRV)",
+    "cure": "Use virus-free seed and control aphids.",
+    "sample_images": [
+      "images/Potato__Leafroll_virus_1.jpg"
+    ]
+  },
+  {
+    "label": "Potato__Mosaic_virus",
+    "crop": "Potato",
+    "disease": "Mosaic virus",
+    "status": "Diseased",
+    "cause": "Potato virus Y (PVY)",
+    "cure": "Use resistant varieties and control vectors.",
+    "sample_images": [
+      "images/Potato__Mosaic_virus_1.jpg"
+    ]
+  },
+  {
+    "label": "Potato__Spindle_tuber_viroid",
+    "crop": "Potato",
+    "disease": "Spindle tuber viroid",
+    "status": "Diseased",
+    "cause": "Potato spindle tuber viroid (PSTVd)",
+    "cure": "Use certified seed and sanitation measures.",
+    "sample_images": [
+      "images/Potato__Spindle_tuber_viroid_1.jpg"
+    ]
+  },
+  {
+    "label": "Rice__Bacterial_Leaf_Blight",
+    "crop": "Rice",
+    "disease": "Bacterial Leaf Blight",
+    "status": "Diseased",
+    "cause": "Bacterium Xanthomonas oryzae",
+    "cure": "Use resistant varieties and proper nitrogen management.",
+    "sample_images": [
+      "images/Rice__Bacterial_Leaf_Blight_1.jpg"
+    ]
+  },
+  {
+    "label": "Rice__Brown_Spot",
+    "crop": "Rice",
+    "disease": "Brown Spot",
+    "status": "Diseased",
+    "cause": "Fungus Bipolaris oryzae",
+    "cure": "Apply seed treatment and fungicides.",
+    "sample_images": [
+      "images/Rice__Brown_Spot_1.jpg"
+    ]
+  },
+  {
+    "label": "Rice__Healthy",
+    "crop": "Rice",
+    "disease": "Healthy",
+    "status": "Healthy",
+    "cause": "None",
+    "cure": "No treatment necessary.",
+    "sample_images": [
+      "images/Rice__Healthy_1.jpg"
+    ]
+  },
+  {
+    "label": "Rice__Hispa",
+    "crop": "Rice",
+    "disease": "Hispa",
+    "status": "Diseased",
+    "cause": "Insect Dicladispa armigera",
+    "cure": "Use insecticides and early planting.",
+    "sample_images": [
+      "images/Rice__Hispa_1.jpg"
+    ]
+  },
+  {
+    "label": "Rice__Leaf_Blast",
+    "crop": "Rice",
+    "disease": "Leaf Blast",
+    "status": "Diseased",
+    "cause": "Fungus Magnaporthe oryzae",
+    "cure": "Use resistant varieties and balanced fertilization.",
+    "sample_images": [
+      "images/Rice__Leaf_Blast_1.jpg"
+    ]
+  },
+  {
+    "label": "Rice__Leaf_Scald",
+    "crop": "Rice",
+    "disease": "Leaf Scald",
+    "status": "Diseased",
+    "cause": "Fungus Monographella albescens",
+    "cure": "Improve drainage and apply fungicides.",
+    "sample_images": [
+      "images/Rice__Leaf_Scald_1.jpg"
+    ]
+  },
+  {
+    "label": "Rice__Narrow_Brown_Leaf_Spot",
+    "crop": "Rice",
+    "disease": "Narrow Brown Leaf Spot",
+    "status": "Diseased",
+    "cause": "Fungus Cercospora oryzae",
+    "cure": "Use resistant varieties and fungicides.",
+    "sample_images": [
+      "images/Rice__Narrow_Brown_Leaf_Spot_1.jpg"
+    ]
+  },
+  {
+    "label": "Rice__Neck_blast",
+    "crop": "Rice",
+    "disease": "Neck Blast",
+    "status": "Diseased",
+    "cause": "Fungus Magnaporthe oryzae",
+    "cure": "Apply fungicides at heading stage.",
+    "sample_images": [
+      "images/Rice__Neck_Blast_1.jpg"
+    ]
+  },
+  {
+    "label": "Rice__Sheath_blight",
+    "crop": "Rice",
+    "disease": "Sheath Blight",
+    "status": "Diseased",
+    "cause": "Fungus Rhizoctonia solani",
+    "cure": "Ensure proper spacing and fungicide application.",
+    "sample_images": [
+      "images/Rice__Sheath_Blight_1.jpg"
+    ]
+  },
+  {
+    "label": "Rice__Tungro",
+    "crop": "Rice",
+    "disease": "Tungro",
+    "status": "Diseased",
+    "cause": "Rice tungro bacilliform and spherical viruses",
+    "cure": "Control leafhopper vectors and use resistant varieties.",
+    "sample_images": [
+      "images/Rice__Tungro_1.jpg"
+    ]
+  },
+  {
+    "label": "Strawberry__Angular_Leaf_Spot",
+    "crop": "Strawberry",
+    "disease": "Angular Leaf Spot",
+    "status": "Diseased",
+    "cause": "Bacterium Xanthomonas fragariae",
+    "cure": "Avoid overhead irrigation and use disease-free plants.",
+    "sample_images": [
+      "images/Strawberry__Angular_Leaf_Spot_1.jpg"
+    ]
+  },
+  {
+    "label": "Strawberry__Anthracnose",
+    "crop": "Strawberry",
+    "disease": "Anthracnose",
+    "status": "Diseased",
+    "cause": "Fungus Colletotrichum spp.",
+    "cure": "Apply fungicides and avoid overhead irrigation.",
+    "sample_images": [
+      "images/Strawberry__Anthracnose_1.jpg"
+    ]
+  },
+  {
+    "label": "Strawberry__Blossom_Blight",
+    "crop": "Strawberry",
+    "disease": "Blossom Blight",
+    "status": "Diseased",
+    "cause": "Fungus Botrytis cinerea",
+    "cure": "Use fungicides during bloom.",
+    "sample_images": [
+      "images/Strawberry__Blossom_Blight_1.jpg"
+    ]
+  },
+  {
+    "label": "Strawberry__Grey_Mold",
+    "crop": "Strawberry",
+    "disease": "Grey Mold",
+    "status": "Diseased",
+    "cause": "Fungus Botrytis cinerea",
+    "cure": "Apply fungicides and remove infected tissue.",
+    "sample_images": [
+      "images/Strawberry__Grey_Mold_1.jpg"
+    ]
+  },
+  {
+    "label": "Strawberry__Healthy",
+    "crop": "Strawberry",
+    "disease": "Healthy",
+    "status": "Healthy",
+    "cause": "None",
+    "cure": "No treatment necessary.",
+    "sample_images": [
+      "images/Strawberry__Healthy_1.jpg"
+    ]
+  },
+  {
+    "label": "Strawberry__Leaf_Scorch",
+    "crop": "Strawberry",
+    "disease": "Leaf Scorch",
+    "status": "Diseased",
+    "cause": "Fungus Diplocarpon earlianum",
+    "cure": "Remove infected leaves and use fungicides.",
+    "sample_images": [
+      "images/Strawberry__Leaf_Scorch_1.jpg"
+    ]
+  },
+  {
+    "label": "Strawberry__Leaf_Spot",
+    "crop": "Strawberry",
+    "disease": "Leaf Spot",
+    "status": "Diseased",
+    "cause": "Fungus Mycosphaerella fragariae",
+    "cure": "Use resistant cultivars and fungicide sprays.",
+    "sample_images": [
+      "images/Strawberry__Leaf_Spot_1.jpg"
+    ]
+  },
+  {
+    "label": "Strawberry__Powdery_Mildew",
+    "crop": "Strawberry",
+    "disease": "Powdery Mildew",
+    "status": "Diseased",
+    "cause": "Fungus Podosphaera aphanis",
+    "cure": "Use sulfur sprays and resistant cultivars.",
+    "sample_images": [
+      "images/Strawberry__Powdery_Mildew_1.jpg"
+    ]
+  },
+  {
+    "label": "Tomato__Bacterial_spot",
+    "crop": "Tomato",
+    "disease": "Bacterial spot",
+    "status": "Diseased",
+    "cause": "Bacterium Xanthomonas spp.",
+    "cure": "Use copper-based bactericides and certified seeds.",
+    "sample_images": [
+      "images/Tomato__Bacterial_spot_1.jpg"
+    ]
+  },
+  {
+    "label": "Tomato__Early_blight",
+    "crop": "Tomato",
+    "disease": "Early blight",
+    "status": "Diseased",
+    "cause": "Fungus Alternaria solani",
+    "cure": "Apply fungicides and rotate crops.",
+    "sample_images": [
+      "images/Tomato__Early_blight_1.jpg"
+    ]
+  },
+  {
+    "label": "Tomato__Healthy",
+    "crop": "Tomato",
+    "disease": "Healthy",
+    "status": "Healthy",
+    "cause": "None",
+    "cure": "No treatment necessary.",
+    "sample_images": [
+      "images/Tomato__Healthy_1.jpg"
+    ]
+  },
+  {
+    "label": "Tomato__Late_blight",
+    "crop": "Tomato",
+    "disease": "Late blight",
+    "status": "Diseased",
+    "cause": "Oomycete Phytophthora infestans",
+    "cure": "Use resistant varieties and apply fungicides.",
+    "sample_images": [
+      "images/Tomato__Late_blight_1.jpg"
+    ]
+  },
+  {
+    "label": "Tomato__Leaf_Mold",
+    "crop": "Tomato",
+    "disease": "Leaf Mold",
+    "status": "Diseased",
+    "cause": "Fungus Passalora fulva",
+    "cure": "Ensure ventilation and apply fungicides.",
+    "sample_images": [
+      "images/Tomato__Leaf_Mold_1.jpg"
+    ]
+  },
+  {
+    "label": "Tomato__Mosaic_virus",
+    "crop": "Tomato",
+    "disease": "Mosaic virus",
+    "status": "Diseased",
+    "cause": "Tomato mosaic virus (ToMV)",
+    "cure": "Remove infected plants and disinfect tools.",
+    "sample_images": [
+      "images/Tomato__Mosaic_virus_1.jpg"
+    ]
+  },
+  {
+    "label": "Tomato__Septoria_leaf_spot",
+    "crop": "Tomato",
+    "disease": "Septoria leaf spot",
+    "status": "Diseased",
+    "cause": "Fungus Septoria lycopersici",
+    "cure": "Apply fungicides and practice crop rotation.",
+    "sample_images": [
+      "images/Tomato__Septoria_leaf_spot_1.jpg"
+    ]
+  },
+  {
+    "label": "Tomato__Spider_mites",
+    "crop": "Tomato",
+    "disease": "Spider mites",
+    "status": "Diseased",
+    "cause": "Insect Tetranychus urticae",
+    "cure": "Use miticides and increase humidity.",
+    "sample_images": [
+      "images/Tomato__Spider_mites_1.jpg"
+    ]
+  },
+  {
+    "label": "Tomato__Target_Spot",
+    "crop": "Tomato",
+    "disease": "Target Spot",
+    "status": "Diseased",
+    "cause": "Fungus Corynespora cassiicola",
+    "cure": "Use fungicides and remove debris.",
+    "sample_images": [
+      "images/Tomato__Target_Spot_1.jpg"
+    ]
+  },
+  {
+    "label": "Tomato__Yellow_Leaf_Curl_Virus",
+    "crop": "Tomato",
+    "disease": "Yellow Leaf Curl Virus",
+    "status": "Diseased",
+    "cause": "Begomovirus transmitted by whiteflies",
+    "cure": "Control whiteflies and use resistant varieties.",
+    "sample_images": [
+      "images/Tomato__Yellow_Leaf_Curl_Virus_1.jpg"
+    ]
+  },
+  {
+    "label": "Wheat__Black_Rust",
+    "crop": "Wheat",
+    "disease": "Black Rust",
+    "status": "Diseased",
+    "cause": "Fungus Puccinia graminis",
+    "cure": "Use resistant varieties and fungicides.",
+    "sample_images": [
+      "images/Wheat__Black_Rust_1.jpg"
+    ]
+  },
+  {
+    "label": "Wheat__Brown_Rust",
+    "crop": "Wheat",
+    "disease": "Brown Rust",
+    "status": "Diseased",
+    "cause": "Fungus Puccinia triticina",
+    "cure": "Apply fungicides and plant resistant varieties.",
+    "sample_images": [
+      "images/Wheat__Brown_Rust_1.jpg"
+    ]
+  },
+  {
+    "label": "Wheat__Healthy",
+    "crop": "Wheat",
+    "disease": "Healthy",
+    "status": "Healthy",
+    "cause": "None",
+    "cure": "No treatment necessary.",
+    "sample_images": [
+      "images/Wheat__Healthy_1.jpg"
+    ]
+  },
+  {
+    "label": "Wheat__Leaf_Blight",
+    "crop": "Wheat",
+    "disease": "Leaf Blight",
+    "status": "Diseased",
+    "cause": "Fungus Bipolaris sorokiniana",
+    "cure": "Use treated seed and rotate crops.",
+    "sample_images": [
+      "images/Wheat__Leaf_Blight_1.jpg"
+    ]
+  },
+  {
+    "label": "Wheat__Mildew",
+    "crop": "Wheat",
+    "disease": "Mildew",
+    "status": "Diseased",
+    "cause": "Fungus Blumeria graminis",
+    "cure": "Apply sulfur or fungicides.",
+    "sample_images": [
+      "images/Wheat__Mildew_1.jpg"
+    ]
+  },
+  {
+    "label": "Wheat__Mite",
+    "crop": "Wheat",
+    "disease": "Mite",
+    "status": "Diseased",
+    "cause": "Aceria tosichella (wheat curl mite)",
+    "cure": "Apply miticides and remove volunteer wheat.",
+    "sample_images": [
+      "images/Wheat__Mite_1.jpg"
+    ]
+  },
+  {
+    "label": "Wheat__Septoria",
+    "crop": "Wheat",
+    "disease": "Septoria",
+    "status": "Diseased",
+    "cause": "Fungus Septoria tritici",
+    "cure": "Use resistant varieties and fungicides.",
+    "sample_images": [
+      "images/Wheat__Septoria_1.jpg"
+    ]
+  },
+  {
+    "label": "Wheat__Smut",
+    "crop": "Wheat",
+    "disease": "Smut",
+    "status": "Diseased",
+    "cause": "Fungus Tilletia spp.",
+    "cure": "Use fungicide-treated seeds.",
+    "sample_images": [
+      "images/Wheat__Smut_1.jpg"
+    ]
+  },
+  {
+    "label": "Wheat__Stem_Fly",
+    "crop": "Wheat",
+    "disease": "Stem Fly",
+    "status": "Diseased",
+    "cause": "Insect Atherigona spp.",
+    "cure": "Use insecticides and early sowing.",
+    "sample_images": [
+      "images/Wheat__Stem_Fly_1.jpg"
+    ]
+  },
+  {
+    "label": "Wheat__Yellow_Rust",
+    "crop": "Wheat",
+    "disease": "Yellow Rust",
+    "status": "Diseased",
+    "cause": "Fungus Puccinia striiformis",
+    "cure": "Plant resistant varieties and apply fungicides.",
+    "sample_images": [
+      "images/Wheat__Yellow_Rust_1.jpg"
+    ]
+  }
+]

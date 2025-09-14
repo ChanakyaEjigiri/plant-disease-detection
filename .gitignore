@@ -1,0 +1,20 @@
+# Node.js dependencies
+node_modules/
+
+# File uploads (user images, etc.)
+uploads/
+
+# Python virtual environment
+venv/
+
+# Python cache
+__pycache__/
+
+# Dataset (too large for git)
+data/
+
+# Accidentally created folder with space
+New folder/
+
+build/
+dist/

@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Plant Disease Detector</title>
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>🌿 Plant Disease Detector</h1>
+
+    <form method="POST" enctype="multipart/form-data">
+      <input type="file" name="image" accept="image/*" capture="environment" required onchange="previewImage(event)">
+      <button type="submit">Predict</button>
+    </form>
+
+    <img id="preview" style="display:none; max-width: 300px; margin-top: 20px;">
+
+    {% if result %}
+    <div class="result">
+      <h2>Prediction Result</h2>
+      <p><strong>Disease:</strong> {{ result.disease }}</p>
+      <p><strong>Confidence:</strong> {{ result.confidence }}</p>
+      <p><strong>Solution:</strong> {{ result.recommendation }}</p>
+      <img src="{{ url_for('static', filename='uploads/' + filename) }}" width="300">
+    </div>
+    {% endif %}
+  </div>
+
+  <script>
+    function previewImage(event) {
+      const reader = new FileReader();
+      reader.onload = function(){
+        const output = document.getElementById('preview');
+        output.src = reader.result;
+        output.style.display = 'block';
+      };
+      reader.readAsDataURL(event.target.files[0]);
+    }
+  </script>
+</body>
+</html>
